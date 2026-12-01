@@ -1,6 +1,6 @@
 # IV. Déploiement
 
-[← III. Plugin GLPI Inventory](Partie-III-plugin-glpi-inventory.md) · [Sommaire](README.md)
+[← III. Plugin GLPI Inventory](Partie-III-plugin-glpi-inventory.md) · [Sommaire](README.md) · [V. Bonus : autres plugins →](Partie-V-bonus-plugins.md)
 
 **Dans cette partie :**
 
@@ -291,4 +291,4 @@ Le module de déploiement du plugin GLPI Inventory a permis d’installer un log
 
 ---
 
-[← III. Plugin GLPI Inventory](Partie-III-plugin-glpi-inventory.md) · [Sommaire](README.md)
+[← III. Plugin GLPI Inventory](Partie-III-plugin-glpi-inventory.md) · [Sommaire](README.md) · [V. Bonus : autres plugins →](Partie-V-bonus-plugins.md)
