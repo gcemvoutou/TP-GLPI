@@ -3,12 +3,6 @@
 ![Debian](https://img.shields.io/badge/Debian-13-A81D33?logo=debian&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-VE-E57000?logo=proxmox&logoColor=white)
 ![GLPI](https://img.shields.io/badge/GLPI-11.0.13-0B5394)
-![Apache](https://img.shields.io/badge/Apache-2.4-D22128?logo=apache&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-11.8.9-003545?logo=mariadb&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-8.4.28-777BB4?logo=php&logoColor=white)
-![GLPI Agent](https://img.shields.io/badge/GLPI%20Agent-1.21-0B5394)
-![Fields](https://img.shields.io/badge/Fields-1.24.7-0B5394)
-![Data Injection](https://img.shields.io/badge/Data%20Injection-2.15.12-0B5394)
 
 ## Présentation du projet
 
